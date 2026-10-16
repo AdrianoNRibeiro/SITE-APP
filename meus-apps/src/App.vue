@@ -61,14 +61,15 @@ const filtrados = computed(() =>
   <section id="contato" class="secao">
     <div class="container">
       <h2>Contato</h2>
-      <p>Precisa de um aplicativo ou de suporte? Fale comigo.</p>
+      <p>Precisa de um aplicativo ou de suporte? Fale comigo no e-mail adriano.neves.r@gmail.com.</p>
+      <p>Ou entre em contato pelo Whatsapp: 31 99589-6704</p>
       <a href="mailto:seuemail@exemplo.com" class="btn">Enviar e-mail</a>
     </div>
   </section>
 
   <footer>
     <div class="container">
-      <p>© 2026 • Seu Nome — Desenvolvedor de Aplicativos</p>
+      <p>© 2026 • Adriano Ribeiro — Desenvolvedor de Aplicativos</p>
     </div>
   </footer>
 </template>
