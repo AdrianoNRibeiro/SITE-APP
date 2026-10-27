@@ -32,4 +32,15 @@ export const apps = [
     android: '/downloads/ta-no-carrim-1.0.apk',
     ios: null,
   },
+  {
+    id: 3,
+    nome: 'Bora Festejar!',
+    descricao: 'Sua festa perfeita começa no planejamento!',
+    categoria: 'Casa',
+    versao: '1.0',
+    tamanho: '52,2 MB',
+    icone: '🎉',
+    android: '/downloads/bora-festejar-1.0.apk',
+    ios: null,
+  },
 ]
