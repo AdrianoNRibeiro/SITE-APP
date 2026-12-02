@@ -1,3 +1,6 @@
+// prints: caminhos das telas do app, ex.: ['/prints/meu-salario/1.png', '/prints/meu-salario/2.png']
+// Coloque as imagens em public/prints/<nome-do-app>/. Sem prints, o card não mostra a galeria.
+
 export const apps = [
   {
     id: 1,
@@ -9,6 +12,7 @@ export const apps = [
     icone: '💰',
     android: '/downloads/meu-salario-2.0.apk',
     ios: null,
+    prints: ['/prints/meu-salario/1.jpeg', '/prints/meu-salario/2.jpeg', '/prints/meu-salario/3.jpeg'],
   },
   {
     id: 2,
@@ -20,6 +24,7 @@ export const apps = [
     icone: '🎖️',
     android: '/downloads/pontos-da-casa-2.0.apk',
     ios: null,
+    prints: ['/prints/pontos-da-casa/1.jpeg', '/prints/pontos-da-casa/2.jpeg', '/prints/pontos-da-casa/3.jpeg','/prints/pontos-da-casa/4.jpeg', '/prints/pontos-da-casa/5.jpeg'],
   },
   {
     id: 3,
@@ -31,6 +36,7 @@ export const apps = [
     icone: '🛒',
     android: '/downloads/ta-no-carrim-2.0.apk',
     ios: null,
+    prints: ['/prints/ta-no-carrim/1.jpeg', '/prints/ta-no-carrim/2.jpeg', '/prints/ta-no-carrim/3.jpeg','/prints/ta-no-carrim/4.jpeg', '/prints/ta-no-carrim/5.jpeg','/prints/ta-no-carrim/6.jpeg'],
   },
   {
     id: 4,
@@ -42,6 +48,7 @@ export const apps = [
     icone: '🎉',
     android: '/downloads/bora-festejar-2.1.apk',
     ios: null,
+    prints: ['/prints/bora-festejar/1.jpeg', '/prints/bora-festejar/2.jpeg', '/prints/bora-festejar/3.jpeg','/prints/bora-festejar/4.jpeg', '/prints/bora-festejar/5.jpeg'],
   },
   {
     id: 5,
@@ -53,6 +60,7 @@ export const apps = [
     icone: '🎮',
     android: '/downloads/game-flow-2.0.apk',
     ios: null,
+    prints: ['/prints/game-flow/1.jpeg', '/prints/game-flow/2.jpeg', '/prints/game-flow/3.jpeg','/prints/game-flow/4.jpeg'],
   },
   {
     id: 6,
@@ -64,6 +72,7 @@ export const apps = [
     icone: '🧙',
     android: '/downloads/life-quest-1.5.apk',
     ios: null,
+    prints: ['/prints/life-quest/1.jpeg', '/prints/life-quest/2.jpeg', '/prints/life-quest/3.jpeg','/prints/life-quest/4.jpeg', '/prints/life-quest/5.jpeg'],
   },
   {
     id: 7,
@@ -75,5 +84,6 @@ export const apps = [
     icone: '🎁',
     android: '/downloads/tirei-voce-1.1.apk',
     ios: null,
+    prints: ['/prints/tirei-voce/1.jpeg', '/prints/tirei-voce/2.jpeg', '/prints/tirei-voce/3.jpeg'],
   },
 ]

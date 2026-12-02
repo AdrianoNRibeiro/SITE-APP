@@ -92,6 +92,91 @@ body {
   background: rgba(108, 140, 255, 0.15); color: var(--destaque);
 }
 
+/* PRINTS DAS TELAS */
+.prints {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--borda) transparent;
+}
+.print-mini {
+  flex: 0 0 auto;
+  width: 86px;
+  aspect-ratio: 9 / 19;
+  padding: 0;
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.3);
+  cursor: zoom-in;
+  scroll-snap-align: start;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.print-mini:hover,
+.print-mini:focus-visible { border-color: var(--destaque); transform: scale(1.03); outline: none; }
+.print-mini img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 24px 16px;
+  background: rgba(5, 8, 18, 0.92);
+  backdrop-filter: blur(6px);
+}
+.lightbox figure { display: flex; flex-direction: column; align-items: center; gap: 10px; max-height: 100%; }
+.lightbox img {
+  max-width: min(420px, 80vw);
+  max-height: calc(100vh - 110px);
+  object-fit: contain;
+  border-radius: 18px;
+  border: 1px solid var(--borda);
+}
+.lightbox figcaption { color: var(--texto-suave); font-size: 0.9rem; }
+.lb-fechar,
+.lb-seta {
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--borda);
+  background: var(--card);
+  color: var(--texto);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.lb-fechar:hover,
+.lb-seta:hover { background: var(--destaque); }
+.lb-fechar {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+}
+.lb-seta {
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  font-size: 1.8rem;
+  line-height: 1;
+}
+@media (max-width: 720px) {
+  .lb-seta { position: absolute; bottom: 24px; }
+  .lb-anterior { left: calc(50% - 64px); }
+  .lb-proximo { right: calc(50% - 64px); }
+  .lightbox img { max-width: 92vw; max-height: calc(100vh - 170px); }
+  .lightbox figure { margin-bottom: 60px; }
+}
+
 .vazio { text-align: center; color: var(--texto-suave); padding: 32px 0; }
 footer { border-top: 1px solid var(--borda); padding: 32px 0; text-align: center; color: var(--texto-suave); }
 
